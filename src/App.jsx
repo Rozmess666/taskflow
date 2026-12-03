@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { Check, ClipboardList, Plus, Trash2, ListTodo, CircleCheck, Sparkles } from 'lucide-react';
 
 const STORAGE_KEY = 'taskflow-tasks';
