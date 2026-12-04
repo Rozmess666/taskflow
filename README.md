@@ -27,24 +27,3 @@ npm run dev
 npm run build
 npm run preview
 ```
-
-## Публикация на GitHub
-
-1. Распакуйте архив.
-2. Откройте папку проекта в терминале.
-3. Выполните `npm install` и убедитесь, что проект запускается.
-4. Создайте пустой репозиторий на GitHub.
-5. Выполните:
-
-```bash
-git init
-git add .
-git commit -m "Initial commit"
-git branch -M main
-git remote add origin https://github.com/ВАШ-АККАУНТ/ИМЯ-РЕПОЗИТОРИЯ.git
-git push -u origin main
-```
-
-Замените URL на адрес своего репозитория.
-
-> Папка `node_modules` не включена в архив: она автоматически создаётся командой `npm install`.
